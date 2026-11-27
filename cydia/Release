@@ -7,10 +7,10 @@ Architectures: iphoneos-arm
 Components: main
 Description: GramMusic — nghe nhạc từ Telegram cho iPhone / iPad iOS 5 / iOS 6 đã jailbreak — https://itovn.github.io/GramMusic/
 MD5Sum:
- 03ab5faad3ad77f0323556fdfd77c528 2214 Packages
- 2adbc0bca7065770a6948a9314e4d6eb 733 Packages.gz
- ecdd12e6a0e114043d42bd97046d0680 881 Packages.bz2
+ 7d260bca7a2f244e0ceefab093886ee3 2214 Packages
+ 4ce4b4026eadcfae7496d74faa9ec9a5 730 Packages.gz
+ a2fe926f685f3077fb8a0f3766cad696 899 Packages.bz2
 SHA256:
- 22ccb11c43e675a2e908380aab4e04be6ba8d5d3486a482d592fbfa342a73e0c 2214 Packages
- 8df67ba384a1132bf1282ac604d2466df9477968cb42109eaa9140b6b0af3037 733 Packages.gz
- 2a2e91c164760103725a6176c2d95bf7bf7ebe845e095e7399113c888f881e57 881 Packages.bz2
+ 060eb21707336f15213e3b4fa892bf0692e8832291f8e278d1804505851bfadf 2214 Packages
+ e096e95cacf66ace860c4c88ed33da68ddf804d419b1d5907400362efa114c0f 730 Packages.gz
+ 7ac5c4dc9b867ab4caeae8597ff3e3e0e8e9c91606ddcbbc979315a241e5ea8c 899 Packages.bz2

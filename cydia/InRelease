@@ -10,25 +10,25 @@ Architectures: iphoneos-arm
 Components: main
 Description: GramMusic — nghe nhạc từ Telegram cho iPhone / iPad iOS 5 / iOS 6 đã jailbreak — https://itovn.github.io/GramMusic/
 MD5Sum:
- 03ab5faad3ad77f0323556fdfd77c528 2214 Packages
- 2adbc0bca7065770a6948a9314e4d6eb 733 Packages.gz
- ecdd12e6a0e114043d42bd97046d0680 881 Packages.bz2
+ 7d260bca7a2f244e0ceefab093886ee3 2214 Packages
+ 4ce4b4026eadcfae7496d74faa9ec9a5 730 Packages.gz
+ a2fe926f685f3077fb8a0f3766cad696 899 Packages.bz2
 SHA256:
- 22ccb11c43e675a2e908380aab4e04be6ba8d5d3486a482d592fbfa342a73e0c 2214 Packages
- 8df67ba384a1132bf1282ac604d2466df9477968cb42109eaa9140b6b0af3037 733 Packages.gz
- 2a2e91c164760103725a6176c2d95bf7bf7ebe845e095e7399113c888f881e57 881 Packages.bz2
+ 060eb21707336f15213e3b4fa892bf0692e8832291f8e278d1804505851bfadf 2214 Packages
+ e096e95cacf66ace860c4c88ed33da68ddf804d419b1d5907400362efa114c0f 730 Packages.gz
+ 7ac5c4dc9b867ab4caeae8597ff3e3e0e8e9c91606ddcbbc979315a241e5ea8c 899 Packages.bz2
 
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEqhv4PtoY/BTBoWndN4RcxPdd3ZcFAmsJMbgACgkQN4RcxPdd
-3ZckrwwAsRrUIN75eMDjoEZtES6LOXBPDj8h3sq3OJDjJvtzegt3xnchR4DS8SQE
-ip8UL8ZB3MSrYB5RPlkXyjgHQAMP43vtbjINwv/rwPp5wOMLHuRqHdEhwmH+Y7ns
-4Vqb1KawkODBNSV3Knsd1Zn2BGqXiPhDt7KcDqAIAIEyp0WAWDi1Lm7Ne5KwNFDb
-7q9/kjyZ9WWjH5oE0I1HGH3Q8fX9uQV1V38OA5Y7X3Jkmcv3pmZTJQYM2H3Oq0h0
-f7ThZ5cwLOAre/BqqXF/L+l43nILH311BDL93R3xRiTRkDTcEqYAwQLjqCzCoq8o
-KLOOwGYFz7YOK7zXzssUOIOzqfkuM4ik80+bd9lk89XixuhybBDQOd0nb/TRF2Xg
-MDB/XlblsVMV4hiAGbablQuQrbGsNtpgnMNTdGVLEkT2fn0BzUJYAyk2aYHyNL81
-QFI/bD+DtUoo54PM6CQreODPIw0J9lbVUcG92cGlv+/HhqgIL0Yw2w3mIxjXHKFS
-pFm+JSKt
-=gBXs
+iQGzBAEBCAAdFiEEqhv4PtoY/BTBoWndN4RcxPdd3ZcFAmsJWToACgkQN4RcxPdd
+3ZdDwAv8D68S/NwocIJWAEhg7ATq83Z/IHJMEH0zOHMdfNr6+bLxjYG7kA9rgRIX
+xsO8pxxiGfkOPbJIQGE72lqX4BnTpgBdACJ/ctRcXT+5YTxN7vf4pDXAGbrqKvFJ
+mDlkaZE/EcbCbFGny3UoMWCzP5SXrkC7/i7jXh9SLjLw3ytKPdDvICP91je0coxo
+Mh3aqbKyi6sxlyEjD54kYhhdh1BErHdDHVuxuaY8t2ekil/kLPgXol8+wDuoW3mo
+UDBUcNFK5MyrrmubVSpU5hUgUq1um9/Uzdp916lhGxZZcwtWYc1EE014yXI6PiqP
+BSx7bzvFvTMePWRnczRsAoWcqxrN8HSIdPn/zPHrwz+gfQzmVziU8j7Jyoo1RsNy
+dM9ARTaTIbFn5e0f0TZp/DW74lp3RdxzfhGXJZFyvtMzYfQ6pjAJuwo8q+7jvO7M
+dsyRqyYb5wf6fEBT1O+/ENWF2KWrx0IKP0/7UQfLulktBfEkfjBiq3XdQYHSQ/iU
+q0DzL0Kh
+=vDQb
 -----END PGP SIGNATURE-----
