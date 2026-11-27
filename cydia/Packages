@@ -1,23 +1,4 @@
 Package: vn.grammusic.app
-Version: 1.0.2
-Architecture: iphoneos-arm
-Maintainer: GramMusic
-Installed-Size: 6488
-Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader
-Filename: debs/vn.grammusic.app_1.0.2_iphoneos-arm.deb
-Size: 3139394
-MD5sum: ab68f77b41525e8b2be34fab2e60166e
-SHA1: e891a5bec6a672c6bff2e6cd8d0b88276e7f61c4
-SHA256: 2c57290aa5c93ff16e6aa338842a89b9fcb5b399e3ba762278398dc0a5aea7e1
-Section: Multimedia
-Description: Nghe nhac Telegram tren iOS 5 / 6: FLAC, loi bai hat, dieu khien tren man hinh khoa (khong chinh thuc)
-Author: GramMusic
-Icon: file:///Applications/GramMusic.app/Icon@2x.png
-Name: GramMusic
-Depiction: https://itovn.github.io/GramMusic/cydia/depiction.html
-Homepage: https://itovn.github.io/GramMusic/
-
-Package: vn.grammusic.app
 Version: 1.0.3
 Architecture: iphoneos-arm
 Maintainer: GramMusic
@@ -47,6 +28,25 @@ Size: 3209030
 MD5sum: 7235f47d1002af6c9aa965510b7b9d13
 SHA1: 736357206fb85ca720e1624aa6203bf607620c32
 SHA256: 3503249b5b01615753746855c0e7f2b0ff6ec5c7c8e0f5c2f47773dea8effa4e
+Section: Multimedia
+Description: Nghe nhac Telegram tren iOS 5 / 6: FLAC, loi bai hat, dieu khien tren man hinh khoa (khong chinh thuc)
+Author: GramMusic
+Icon: file:///Applications/GramMusic.app/Icon@2x.png
+Name: GramMusic
+Depiction: https://itovn.github.io/GramMusic/cydia/depiction.html
+Homepage: https://itovn.github.io/GramMusic/
+
+Package: vn.grammusic.app
+Version: 1.0.5
+Architecture: iphoneos-arm
+Maintainer: GramMusic
+Installed-Size: 7156
+Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader
+Filename: debs/vn.grammusic.app_1.0.5_iphoneos-arm.deb
+Size: 3250370
+MD5sum: 46f28636c388b2ac2320a6a0649fce39
+SHA1: e18257d2f60b775fd152e71a0f8e4e89f4667a5c
+SHA256: 5fa93233469ae49a8f7e8b1493be655f8e1ac7458377b3459d4bfad5a8acad42
 Section: Multimedia
 Description: Nghe nhac Telegram tren iOS 5 / 6: FLAC, loi bai hat, dieu khien tren man hinh khoa (khong chinh thuc)
 Author: GramMusic

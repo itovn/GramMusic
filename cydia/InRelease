@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: GramMusic
+Label: GramMusic
+Suite: stable
+Version: 1.0
+Codename: ios6
+Architectures: iphoneos-arm
+Components: main
+Description: GramMusic — nghe nhạc từ Telegram cho iPhone / iPad iOS 5 / iOS 6 đã jailbreak — https://itovn.github.io/GramMusic/
+MD5Sum:
+ 03ab5faad3ad77f0323556fdfd77c528 2214 Packages
+ 2adbc0bca7065770a6948a9314e4d6eb 733 Packages.gz
+ ecdd12e6a0e114043d42bd97046d0680 881 Packages.bz2
+SHA256:
+ 22ccb11c43e675a2e908380aab4e04be6ba8d5d3486a482d592fbfa342a73e0c 2214 Packages
+ 8df67ba384a1132bf1282ac604d2466df9477968cb42109eaa9140b6b0af3037 733 Packages.gz
+ 2a2e91c164760103725a6176c2d95bf7bf7ebe845e095e7399113c888f881e57 881 Packages.bz2
+
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCAAdFiEEqhv4PtoY/BTBoWndN4RcxPdd3ZcFAmsJMbgACgkQN4RcxPdd
+3ZckrwwAsRrUIN75eMDjoEZtES6LOXBPDj8h3sq3OJDjJvtzegt3xnchR4DS8SQE
+ip8UL8ZB3MSrYB5RPlkXyjgHQAMP43vtbjINwv/rwPp5wOMLHuRqHdEhwmH+Y7ns
+4Vqb1KawkODBNSV3Knsd1Zn2BGqXiPhDt7KcDqAIAIEyp0WAWDi1Lm7Ne5KwNFDb
+7q9/kjyZ9WWjH5oE0I1HGH3Q8fX9uQV1V38OA5Y7X3Jkmcv3pmZTJQYM2H3Oq0h0
+f7ThZ5cwLOAre/BqqXF/L+l43nILH311BDL93R3xRiTRkDTcEqYAwQLjqCzCoq8o
+KLOOwGYFz7YOK7zXzssUOIOzqfkuM4ik80+bd9lk89XixuhybBDQOd0nb/TRF2Xg
+MDB/XlblsVMV4hiAGbablQuQrbGsNtpgnMNTdGVLEkT2fn0BzUJYAyk2aYHyNL81
+QFI/bD+DtUoo54PM6CQreODPIw0J9lbVUcG92cGlv+/HhqgIL0Yw2w3mIxjXHKFS
+pFm+JSKt
+=gBXs
+-----END PGP SIGNATURE-----
