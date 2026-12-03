@@ -10,25 +10,25 @@ Architectures: iphoneos-arm
 Components: main
 Description: GramMusic — nghe nhạc từ Telegram cho iPhone / iPad iOS 5 / iOS 6 đã jailbreak — https://itovn.github.io/GramMusic/
 MD5Sum:
- 1371bf53595ba8b62a81785cbc42f172 2214 Packages
- 560a0ab99aa5894fc38aaad675fb2b2b 728 Packages.gz
- c1e61de035ed97ec7e57b31e05e27c1c 898 Packages.bz2
+ 017681c74eaada7edae795788390d383 2214 Packages
+ 1afb6f54e93e2bb6dff9e95ca58a263f 727 Packages.gz
+ 14905eb8a559d649cd65df7a14a43b8e 889 Packages.bz2
 SHA256:
- 545c0134dc549a25bcc769ece4f47d793c647120b320cfaad5685cc085857ae6 2214 Packages
- 2c8618223fae2dc23b914dce069fe96ce63f9a37948bef7a0fb9bc0d25aab230 728 Packages.gz
- 04ce868d100fdd1a80d3d0b4ed48e907e73122216ab8f4cfc57eb02776104ffe 898 Packages.bz2
+ 00ba950decea629b6259a516fe06455d9faa394160cb8681a7e91c2e42c2c425 2214 Packages
+ b05dc1a7f7ee820bf329c708cbd1c2c236b5b1e6c69cd83db8733d8afff863d2 727 Packages.gz
+ c0aeb633acfda9560cb64f61839fabb1bb4126180dc34d5a7d555ed2a0604a47 889 Packages.bz2
 
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEqhv4PtoY/BTBoWndN4RcxPdd3ZcFAmsNdaAACgkQN4RcxPdd
-3ZdWigv/Yzwh37DkEzo0hgyFiKbrFj7pJQb2xuQglhM9EvNLDG8Bh67pX/gOuFJC
-Ii4jPuEZx4RtfEt/edXkA0ABcTmecapKoSk2XhYgE0NVBvhb6e7fw+8a/5PDZjZr
-EPCmpgztUxRbN77WGoFJDt8A0AClh8bzUkVXa0TKOvxwKsyT2i5X37QdMiGWkIt6
-tS0gINlKwBstWyasu6Gv+aByvjLeS6l6RA7/j6odBymSdCXUAWlIr3CttCN56mcN
-4svKs9Ur1bJC/w0AJB5YXcxRI3ONZYkZVF+X46q+bMK5h93wu4Jzgax/NDKsZCg5
-pUkEz9707iP90q5uRS1SRLeiTjv6Or/yScfXh+7IfWqdSeyPexLDBPHZ/KJrRVLW
-adsiG9vvsJwPRM/S//8vyQ8Xc4QnqqC/m1NvWD78v+cwa057UlqK4UofUD7exV/S
-cy9634iUMQiRSCZi1e7NT5Bmh5H5eLrDkBI/OBpM7pfVBhzOccr37rTX80mLdgmf
-5PXAN3+N
-=dM5T
+iQGzBAEBCAAdFiEEqhv4PtoY/BTBoWndN4RcxPdd3ZcFAmsRLrMACgkQN4RcxPdd
+3Zf5jwv/evHVereTD3ZGQImuKoAtm1axpKBoAyFTpKAPj5MouJgeY5Cnzsn6jGqI
+xAbO7JDaycJFZoPo01MgQ75dqEbFYTDBRB43PExlsyMOmwxuj+Ugg3uEZm83e3hV
+wm0G4bnPsfE869A51Kue5DXfQf2NZMuMkYyabWqosyFxJDIeb1wk+eu+zw5jU1EE
+7SgKkbllcnPDi5HG6dgD2lLvelA6C85zR0WCZjRsKeD1n7qE+Wc4Fh2gqV75ovvE
+yed8X0H+kVXDm52TTMb/lbJc24NRR46jniUN1buQA0FLz9+irQAMK3RNwkgLaDak
+6lHerVljHNPHBDLQBYG5x9PykZGt1cFEFIrJ7aIPUn5kl3THfBBc6160wM2KQYNr
+3cAtJUTJZIh8SfmTyusJKWKFDzOD43DLku9X+xfeNMia4+oHVMhRsvLl4f8oi06v
+T3axLaTVKz5T4Fo6R7uoFoy7RcVPkoldOHJ2QWTop/SY+U1CkMTu+w9akYj46IfJ
+QG9ppiX+
+=oH9h
 -----END PGP SIGNATURE-----
